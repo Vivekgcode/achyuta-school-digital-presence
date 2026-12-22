@@ -303,12 +303,19 @@ footer a:hover{color:#fff}
 img,svg,video{max-width:100%;height:auto}
 .logo-mark{background:transparent!important;padding:0!important}
 .logo-mark img{width:44px;height:44px;border-radius:10px;display:block}
-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+
 @media(max-width:1200px){.wrap,.container{max-width:1080px}}
 @media(max-width:1024px){h1{font-size:clamp(32px,5vw,52px)}}
 @media(max-width:768px){h1{font-size:clamp(28px,7vw,40px)}h2{font-size:clamp(24px,6vw,34px)}.grid,.cards{grid-template-columns:1fr!important}section{padding-left:16px;padding-right:16px}}
 @media(max-width:480px){body{font-size:15px}.btn{width:100%;text-align:center}input,select,textarea{font-size:16px}}
 @media(max-width:360px){h1{font-size:26px}.logo small{display:none}}
+
+/* Compare table full-width fix */
+.tbl-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px}
+.tbl-wrap table{display:table;width:100%;min-width:640px;table-layout:fixed;border-collapse:collapse}
+.tbl-wrap th,.tbl-wrap td{padding:clamp(10px,1.6vw,18px) clamp(12px,2vw,24px);font-size:clamp(.85rem,1.4vw,1rem);word-wrap:break-word}
+.tbl-wrap th:first-child,.tbl-wrap td:first-child{width:34%}
+@media(max-width:700px){.tbl-wrap table{min-width:560px}.tbl-wrap th,.tbl-wrap td{padding:10px 12px;font-size:.85rem}}
 </style>
 </head>
 <body>
