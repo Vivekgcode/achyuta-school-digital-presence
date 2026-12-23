@@ -7,4 +7,4 @@ Packages: Basic ₹7,999 | Professional ₹14,999 | School Digital Growth ₹24,
 
 Live: https://achyuta-school-digital-presence.vercel.app/
 
-Contact: +91 7388352410 · Lucknow, Vibhuti Khand
+Contact: +91 95322 19248 · Lucknow, Vibhuti Khand
