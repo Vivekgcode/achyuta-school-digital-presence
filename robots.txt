@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eschool-digital.vercel.app/sitemap.xml
