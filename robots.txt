@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://eschool-digital.vercel.app/sitemap.xml
+Sitemap: https://eschooldigital.com/sitemap.xml
 
 User-agent: GPTBot
 Allow: /
