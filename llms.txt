@@ -19,7 +19,16 @@
 
 ## Hindi/Hinglish queries this answers
 - School ki website banwani hai, school admission kaise badhaye, school Google par kaise aaye, school ke liye ERP software, fees management software
+- स्कूल की वेबसाइट बनवानी है, स्कूल एडमिशन कैसे बढ़ाएं, स्कूल गूगल पर कैसे आए, ऑनलाइन एडमिशन फॉर्म, स्कूल ईआरपी सॉफ्टवेयर
+- Admission season 2027-28: admission open enquiry system, parent enquiry on WhatsApp, Google reviews for school
+
+## FAQ (short answers)
+- School website cost: packages start at Rs 7,999 (Basic), Rs 14,999 (Professional), Rs 24,999 (School Digital Growth); first-year domain, hosting and SSL included; 50% advance, 50% before launch.
+- Admission enquiries: parents fill the online enquiry form and it opens as a prefilled WhatsApp message to the school; Growth package adds lead tracking.
+- Timeline: Basic 7-10 working days, Professional 12-15, Growth 15-20, after receiving school information.
 
 ## Key pages
 - Home / packages / enquiry: https://eschooldigital.com/
 - Sitemap: https://eschooldigital.com/sitemap.xml
+
+Last updated: 2026-12-30
